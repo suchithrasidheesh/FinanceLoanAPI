@@ -21,7 +21,7 @@ namespace FinanceLoanAPI.Controllers
                     Department="IT",
                     JoiningDate=DateTime.Now
                 }
-
+                 
             };
             return Ok(employee);
         }
